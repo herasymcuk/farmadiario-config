@@ -1,0 +1,71 @@
+{
+  "version": "2026-12",
+  "updatedAt": "2026-12-01",
+  "cities": [
+    {
+      "comune": "Viterbo",
+      "capList": ["01100"],
+      "sourceLabel": "Turno Ufficiale ASL Viterbo",
+      "guardiaMedica": {
+        "nome": "Guardia Medica Viterbo",
+        "indirizzo": "Via E. Fermi 15, 01100 Viterbo",
+        "telefono": "0761237695"
+      },
+      "defaultWeekdayHours": "08:35-13:00 16:00-19:30",
+      "diurnoFestivoHours": "08:35-19:30",
+      "notturnoHours": "08:35-13:00 16:00-08:35",
+      "pharmacies": {
+        "quercia": { "nome": "Farmacia Comunale La Quercia", "indirizzo": "Piazza Campo Graziano 35/C, La Quercia, 01100 Viterbo", "telefono": "0761343384" },
+        "cappuccini": { "nome": "Farmacia Cappuccini S.r.l.", "indirizzo": "Via Vicenza 40/A, 01100 Viterbo", "telefono": "0761342630" },
+        "carmine": { "nome": "Farmacia Del Carmine S.A.S.", "indirizzo": "Via Castello di Vetulonia 20, 01100 Viterbo", "telefono": "0761324188" },
+        "riccardi": { "nome": "Farmacia Riccardi S.r.l.", "indirizzo": "Via della Palazzina 195/199, 01100 Viterbo", "telefono": "0761250825" },
+        "sacrario": { "nome": "Farmacia Del Sacrario S.r.l.", "indirizzo": "Piazza dei Caduti 12/15, 01100 Viterbo", "telefono": "0761304034" },
+        "sbarbara": { "nome": "Farmacia Comunale S. Barbara", "indirizzo": "Via Porsenna 41, 01100 Viterbo", "telefono": "0761250059" },
+        "trieste": { "nome": "Farmacia Viale Trieste S.r.l.", "indirizzo": "Viale Trieste 36/A, 01100 Viterbo", "telefono": "0761341083" },
+        "carlini": { "nome": "Farmacia Carlini S.A.S.", "indirizzo": "Via della Sapienza 5/7, 01100 Viterbo", "telefono": "0761304613" },
+        "montalboldi": { "nome": "Farmacia Montalboldi S.n.c.", "indirizzo": "Piazza Verdi 1/A, 01100 Viterbo", "telefono": "0761341902" },
+        "rossi": { "nome": "Farmacia Rossi S.r.l. (Loc. Pietrare)", "indirizzo": "Largo Africa 14, 01100 Viterbo", "telefono": "0761343121" },
+        "papi": { "nome": "Farmacia Dei Papi S.n.c.", "indirizzo": "Via Cassia Nord 13/A-13/C, 01100 Viterbo", "telefono": "0761270110" },
+        "pilastro": { "nome": "Farmacia Il Pilastro S.A.S.", "indirizzo": "Via Carlo Minciotti 35, 01100 Viterbo", "telefono": "0761341072" },
+        "petroselli": { "nome": "Farmacia Petroselli S.A.S.", "indirizzo": "Via Carlo Cattaneo 30/D, 01100 Viterbo", "telefono": "0761324240" },
+        "galiano": { "nome": "Farmacia Galiano S.n.c.", "indirizzo": "Via Garibaldi 1, 01100 Viterbo", "telefono": "0761304183" },
+        "gabrielerossi": { "nome": "Farmacia Gabriele Rossi S.A.S. (Zona S. Lucia)", "indirizzo": "Via Madre Teresa di Calcutta 2/C, 01100 Viterbo", "telefono": "0761250883" },
+        "murialdo": { "nome": "Farmacia Il Murialdo S.r.l.", "indirizzo": "Via Monti Cimini 15/F, 01100 Viterbo", "telefono": "0761972592" },
+        "riello": { "nome": "Farmacia Comunale Riello", "indirizzo": "Via Luigi Galvani 38, 01100 Viterbo", "telefono": "07611580075" }
+      },
+      "days": {
+        "2026-12-01": { "festivo": false, "diurno": [], "notturno": ["riccardi"], "pomeriggio": "ALL" },
+        "2026-12-02": { "festivo": false, "diurno": [], "notturno": ["sbarbara"], "pomeriggio": "ALL" },
+        "2026-12-03": { "festivo": false, "diurno": [], "notturno": ["rossi"], "pomeriggio": "ALL" },
+        "2026-12-04": { "festivo": false, "diurno": [], "notturno": ["trieste"], "pomeriggio": "ALL" },
+        "2026-12-05": { "festivo": false, "diurno": [], "notturno": ["sacrario"], "pomeriggio": ["carlini", "riello", "sbarbara", "sacrario", "gabrielerossi", "trieste", "murialdo", "papi", "petroselli", "riccardi", "rossi"] },
+        "2026-12-06": { "festivo": true,  "diurno": ["papi"], "notturno": ["riello"], "pomeriggio": ["riello", "papi"] },
+        "2026-12-07": { "festivo": false, "diurno": [], "notturno": ["montalboldi"], "pomeriggio": "ALL" },
+        "2026-12-08": { "festivo": true,  "diurno": ["carlini"], "notturno": ["gabrielerossi"], "pomeriggio": ["gabrielerossi", "carlini"] },
+        "2026-12-09": { "festivo": false, "diurno": [], "notturno": ["quercia"], "pomeriggio": "ALL" },
+        "2026-12-10": { "festivo": false, "diurno": [], "notturno": ["pilastro"], "pomeriggio": "ALL" },
+        "2026-12-11": { "festivo": false, "diurno": [], "notturno": ["riccardi"], "pomeriggio": "ALL" },
+        "2026-12-12": { "festivo": false, "diurno": [], "notturno": ["cappuccini"], "pomeriggio": "ALL_EXCEPT:trieste" },
+        "2026-12-13": { "festivo": true,  "diurno": ["galiano"], "notturno": ["murialdo"], "pomeriggio": ["murialdo", "galiano"] },
+        "2026-12-14": { "festivo": false, "diurno": [], "notturno": ["sacrario"], "pomeriggio": "ALL" },
+        "2026-12-15": { "festivo": false, "diurno": [], "notturno": ["papi"], "pomeriggio": "ALL" },
+        "2026-12-16": { "festivo": false, "diurno": [], "notturno": ["carmine"], "pomeriggio": "ALL" },
+        "2026-12-17": { "festivo": false, "diurno": [], "notturno": ["trieste"], "pomeriggio": "ALL" },
+        "2026-12-18": { "festivo": false, "diurno": [], "notturno": ["petroselli"], "pomeriggio": "ALL" },
+        "2026-12-19": { "festivo": false, "diurno": [], "notturno": ["riello"], "pomeriggio": ["carlini", "riello", "sbarbara", "sacrario", "gabrielerossi", "trieste", "murialdo", "papi", "petroselli", "riccardi", "rossi"] },
+        "2026-12-20": { "festivo": true,  "diurno": ["pilastro"], "notturno": ["quercia"], "pomeriggio": ["quercia", "pilastro"] },
+        "2026-12-21": { "festivo": false, "diurno": [], "notturno": ["cappuccini"], "pomeriggio": "ALL" },
+        "2026-12-22": { "festivo": false, "diurno": [], "notturno": ["carlini"], "pomeriggio": "ALL" },
+        "2026-12-23": { "festivo": false, "diurno": [], "notturno": ["galiano"], "pomeriggio": "ALL" },
+        "2026-12-24": { "festivo": false, "diurno": [], "notturno": ["sacrario"], "pomeriggio": "ALL" },
+        "2026-12-25": { "festivo": true,  "diurno": ["rossi"], "notturno": ["sbarbara"], "pomeriggio": ["sbarbara", "rossi"] },
+        "2026-12-26": { "festivo": true,  "diurno": ["montalboldi"], "notturno": ["riccardi"], "pomeriggio": ["riccardi", "montalboldi"] },
+        "2026-12-27": { "festivo": true,  "diurno": ["trieste"], "notturno": ["gabrielerossi"], "pomeriggio": ["gabrielerossi", "trieste"] },
+        "2026-12-28": { "festivo": false, "diurno": [], "notturno": ["murialdo"], "pomeriggio": "ALL" },
+        "2026-12-29": { "festivo": false, "diurno": [], "notturno": ["papi"], "pomeriggio": "ALL" },
+        "2026-12-30": { "festivo": false, "diurno": [], "notturno": ["petroselli"], "pomeriggio": "ALL" },
+        "2026-12-31": { "festivo": false, "diurno": [], "notturno": ["carmine"], "pomeriggio": "ALL" }
+      }
+    }
+  ]
+}
