@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-11-25T09:30:42.604Z",
+  "last_updated": "2026-12-01T11:22:21.638Z",
   "revoked_aics": [
     {
       "aic": "041505013",
@@ -109,6 +109,1086 @@
       "grace_days": 0,
       "date": "2026-11-24",
       "circular": "157/2026"
+    },
+    {
+      "aic": "027352057",
+      "name": "LEVOFOLENE*1 flaconcino IM EV 25 mg",
+      "company": "ALFASIGMA SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "046546014",
+      "name": "TREPROSTINIL DR. REDDY'S*1 flaconcino EV SC 20 ml 1 mg/ml",
+      "company": "DR. REDDY’S Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "046546026",
+      "name": "TREPROSTINIL DR. REDDY'S*1 flaconcino EV SC 20 ml 2,5 mg/ml",
+      "company": "DR. REDDY’S Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "046546038",
+      "name": "TREPROSTINIL DR. REDDY'S*1 flaconcino EV SC 20 ml 5 mg/ml",
+      "company": "DR. REDDY’S Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "046546040",
+      "name": "TREPROSTINIL DR. REDDY'S*1 flaconcino EV SC 20 ml 10 mg/ml",
+      "company": "DR. REDDY’S Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051256016",
+      "name": "THEDITRAX*28 cpr riv 14 mg",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051256028",
+      "name": "THEDITRAX*84 cpr riv 14 mg",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049366014",
+      "name": "SUGAMMADEX SANDOZ*10 flaconcini EV 2 ml 100 mg/ml",
+      "company": "SANDOZ SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049366026",
+      "name": "SUGAMMADEX SANDOZ*10 flaconcini EV 5 ml 100 mg/ml",
+      "company": "SANDOZ SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049366038",
+      "name": "SUGAMMADEX SANDOZ*1 flaconcino EV 5 ml 100 mg/ml",
+      "company": "SANDOZ SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052258011",
+      "name": "TRANSTEC*3 cerotti transdermici 20 mg 35 mcg/ora",
+      "company": "BB FARMA Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "050423019",
+      "name": "DICLOABAK*collirio 1 flacone 10 ml 1 mg/ml con contagocce",
+      "company": "BB FARMA Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "050329010",
+      "name": "LANSOX*28 cps 30 mg",
+      "company": "BB FARMA Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049796016",
+      "name": "LIMPIDEX*14 cps 30 mg",
+      "company": "BB FARMA Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049796028",
+      "name": "LIMPIDEX*14 cps 15 mg",
+      "company": "BB FARMA Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039694056",
+      "name": "ENTEROGERMINA*orale sosp 10 flaconcini 2 mld 5 ml",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052779016",
+      "name": "EZETROL*30 cpr 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "049836012",
+      "name": "FEMARA*30 cpr riv 2,5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "036071052",
+      "name": "FLUIMUCIL*30 cpr eff 600 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039280019",
+      "name": "GENTALYN BETA*crema derm 30 g 0,1% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052525019",
+      "name": "GRACIAL*7 cpr blu + 15 cpr bianche",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "053115010",
+      "name": "HIZAAR*28 cpr rivestite 50 mg + 12,5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038532026",
+      "name": "IBUSTRIN*30 cpr 200 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038677047",
+      "name": "IMODIUM*12 cpr orosolubili 2 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "053113015",
+      "name": "KLAIRA*1x28 cpr rivestite",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052827019",
+      "name": "LESTRONETTE*21 cpr rivestite 0,1 mg + 0,02 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038857049",
+      "name": "MAALOX*40 cpr mast 400 mg + 400 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052806015",
+      "name": "MALARONE*12 cpr rivestite 250 mg + 100 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "048630014",
+      "name": "MEDROL*30 cpr 4 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "053116012",
+      "name": "MINOXIDIL BAILLEUL*soluzione cutanea 3 flaconi 60 ml con pompa spray ed applicatore",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038855021",
+      "name": "MOTILIUM*30 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "042833018",
+      "name": "NAPRILENE*14 cpr 20 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "043663020",
+      "name": "NORVASC*14 cpr 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "048631016",
+      "name": "NUROFEN*12 cpr riv 200 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039324076",
+      "name": "NUROFEN FEBBRE E DOLORE*orale sosp 100 ml 200 mg/5 ml fragola senza zucchero con siringa dosatrice",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039324088",
+      "name": "NUROFEN FEBBRE E DOLORE*orale sosp 100 ml 200 mg/5 ml arancia senza zucchero con siringa dosatrice",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991016",
+      "name": "TOBRAL*collirio 5 ml 0,3%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991079",
+      "name": "TOBRAL*collirio 5 ml 0,3% flacone contagocce",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038852036",
+      "name": "TRAVELGUM*10 gomme da masticare 20 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "036069045",
+      "name": "VOLTAREN EMULGEL*gel derm 100 g 1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "036069019",
+      "name": "VOLTAREN EMULGEL*gel derm 50 g 1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "036069060",
+      "name": "VOLTAREN EMULGEL*gel derm 100 g 2%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482055",
+      "name": "XANAX*20 cpr 0,50 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482079",
+      "name": "XANAX*20 cpr 0,25 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482081",
+      "name": "XANAX*20 cpr 1 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482093",
+      "name": "XANAX*20 cpr 0,25 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482105",
+      "name": "XANAX*20 cpr 0,50 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038482117",
+      "name": "XANAX*20 cpr 1 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038300012",
+      "name": "YASMIN*21 cpr riv 3 mg + 0,03 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038481026",
+      "name": "ZESTRIL*14 cpr 5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039316043",
+      "name": "ZIRTEC*7 cpr rivestite 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039316029",
+      "name": "ZIRTEC*orale gtt 20 ml 10 mg/ml flacone",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052083021",
+      "name": "ZOLOFT*30 cpr riv 100 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052083019",
+      "name": "ZOLOFT*30 cpr riv div 50 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039345018",
+      "name": "PEVARYL*crema derm 30 g 1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052105018",
+      "name": "PROGYNOVA*20 cpr rivestite 2 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038484034",
+      "name": "SIRDALUD*20 cpr 2 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051262018",
+      "name": "SPASMOMEN*30 cpr riv 40 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194104",
+      "name": "STILNOX*30 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194116",
+      "name": "STILNOX*14 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194078",
+      "name": "STILNOX*30 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194092",
+      "name": "STILNOX*14 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194128",
+      "name": "STILNOX*28 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194130",
+      "name": "STILNOX*28 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038194080",
+      "name": "STILNOX*30 cpr riv 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "044501017",
+      "name": "TIMOGEL*gel oftalmico 30 monodose 0,4 g 1 mg/g",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861011",
+      "name": "TOBRADEX*collirio 5 ml 0,3% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861035",
+      "name": "TOBRADEX*collirio 5 ml 0,3% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861047",
+      "name": "TOBRADEX*collirio 5 ml 0,3% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861050",
+      "name": "TOBRADEX*collirio 5 ml 0,3% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861062",
+      "name": "TOBRADEX*unguento oftalmico 0,3% + 0,1% 3,5 g",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038861074",
+      "name": "TOBRADEX*collirio 5 ml 0,3% + 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991028",
+      "name": "TOBRAL*collirio 5 ml 0,3%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991030",
+      "name": "TOBRAL*collirio 5 ml 0,3%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991042",
+      "name": "TOBRAL*ung oftalm 3,5 g 0,3%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038991055",
+      "name": "TOBRAL*collirio 5 ml 0,3% flacone contagocce",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "040965028",
+      "name": "DEPAKIN CHRONO*30 cpr 300 mg rilascio prolungato",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "040965055",
+      "name": "DEPAKIN CHRONO*30 cpr 500 mg rilascio prolungato flacone",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039330016",
+      "name": "DIOSMECTAL*orale sosp 30 bust 3 g",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038295046",
+      "name": "DIPROSALIC*unguento dermatologico 30 g 0,05% + 3%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052526011",
+      "name": "DITROPAN*30 cpr 5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051038014",
+      "name": "DONA*orale polv 30 bust 1.500 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052798016",
+      "name": "DUCRESSA*collirio 5 ml 1 mg/ml + 5 mg/ml",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038283040",
+      "name": "DULCOLAX*40 cpr riv 5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052374016",
+      "name": "DUOFILM*collodio 1 flacone 15 ml 16,7% + 15%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "047274016",
+      "name": "EFFIPREV*21 cpr riv 2 mg + 0,03 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "045662018",
+      "name": "ELOCON*crema derm 30 g 0,1%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039782040",
+      "name": "ADALAT CRONO*14 cpr 30 mg rilascio modificato",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051614016",
+      "name": "ALMOGRAN*6 cpr riv 12,5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052785019",
+      "name": "ARIMIDEX*28 cpr rivestite 1 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052762010",
+      "name": "AROMASIN*30 cpr riv 25 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038291047",
+      "name": "AUGMENTIN*12 cpr rivestite 875 mg + 125 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038291050",
+      "name": "AUGMENTIN*12 cpr rivestite 875 mg + 125 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038291086",
+      "name": "AUGMENTIN*12 cpr rivestite 875 mg + 125 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "038291124",
+      "name": "AUGMENTIN*12 cpr rivestite 875 mg + 125 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "047389010",
+      "name": "AZALIA*28 cpr rivestite 75 mcg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052387014",
+      "name": "BECOZYM*20 cpr gastroresistenti",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052478017",
+      "name": "BENERVA*20 cpr gastroresistenti 300 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "041248028",
+      "name": "BETABIOPTAL*collirio sosp 5 ml 0,2% + 0,5%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "037981014",
+      "name": "BETADINE*soluz cutanea 125 ml 10%",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039693041",
+      "name": "BRUFEN*30 cpr riv 600 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039693054",
+      "name": "BRUFEN*30 cpr riv 400 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039693066",
+      "name": "BRUFEN*30 cpr riv 600 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052612013",
+      "name": "BRUFEN ANALGESICO*12 cpr rivestite 200 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "050475019",
+      "name": "CAPILAREMA*30 cps 75 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039368030",
+      "name": "CIPRALEX*28 cpr rivestite 10 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "042875043",
+      "name": "CONGESCOR*28 cpr riv 2,5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "042875017",
+      "name": "CONGESCOR*28 cpr riv 2,5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "042875029",
+      "name": "CONGESCOR*28 cpr riv 1,25 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "042875031",
+      "name": "CONGESCOR*28 cpr riv 5 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "051053015",
+      "name": "COVERSYL*30 cpr riv 5 mg flacone",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "052306014",
+      "name": "DAYLETTE*1x24 cpr riv 3 mg + 0,02 mg + 4 cpr riv placebo",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039324064",
+      "name": "NUROFEN FEBBRE E DOLORE*orale sospensione 100 ml 200 mg/5 mlfragola senza zucchero con cucchiaio dos",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039324049",
+      "name": "NUROFEN FEBBRE E DOLORE*BB orale sosp 150 ml 100 mg/5 ml arancia senza zucchero con siringa",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039324052",
+      "name": "NUROFEN FEBBRE E DOLORE*BB orale sosp 150 ml 100 mg/5 ml arancia senza zucchero con siringa",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039828165",
+      "name": "PANTORC*28 cpr gastrores 20 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039828153",
+      "name": "PANTORC*28 cpr gastrores 20 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039828140",
+      "name": "PANTORC*28 cpr gastrores 40 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039828177",
+      "name": "PANTORC*28 cpr gastrores 40 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "aic": "039828191",
+      "name": "PANTORC*28 cpr gastrores 40 mg",
+      "company": "PROGRAMMI SANIT. INTEGRATI Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
     }
   ],
   "revoked_prefixes6": [
@@ -138,6 +1218,33 @@
       "grace_days": 180,
       "date": "2026-11-24",
       "circular": "157/2026"
+    },
+    {
+      "prefix6": "050733",
+      "name": "RISPERIDONE GRINDEKS*",
+      "company": "AS GRINDEKS",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "prefix6": "050486",
+      "name": "LISINOPRIL GRINDEKS*",
+      "company": "AS GRINDEKS",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
+    },
+    {
+      "prefix6": "037987",
+      "name": "AMLODIPINA PENSA*",
+      "company": "TOWA PHARMACEUTICAL SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-01",
+      "circular": "165"
     }
   ],
   "recalled_lots": [
