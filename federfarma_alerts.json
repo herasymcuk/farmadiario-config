@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-01T11:22:21.638Z",
+  "last_updated": "2026-12-09T11:22:30.906Z",
   "revoked_aics": [
     {
       "aic": "041505013",
@@ -1189,6 +1189,393 @@
       "grace_days": 180,
       "date": "2026-12-01",
       "circular": "165"
+    },
+    {
+      "aic": "050870017",
+      "name": "TRABECTEDINA EG*1 flaconcino INFUS EV 0,25 mg polv",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "050870029",
+      "name": "TRABECTEDINA EG*1 flaconcino INFUS EV 1 mg polv",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034885020",
+      "name": "NADIXA*crema derm 10 g 1%",
+      "company": "FERRER INTERNACIONAL SA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034885032",
+      "name": "NADIXA*crema derm 20 g 1%",
+      "company": "FERRER INTERNACIONAL SA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034885044",
+      "name": "NADIXA*crema derm 25 g 1%",
+      "company": "FERRER INTERNACIONAL SA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034885057",
+      "name": "NADIXA*crema derm 30 g 1%",
+      "company": "FERRER INTERNACIONAL SA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935698",
+      "name": "ZELDOX*100 cps 80 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935686",
+      "name": "ZELDOX*100 cps 80 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935609",
+      "name": "ZELDOX*100 cps 60 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935597",
+      "name": "ZELDOX*100 cps 60 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935510",
+      "name": "ZELDOX*100 cps 40 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935508",
+      "name": "ZELDOX*100 cps 40 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935421",
+      "name": "ZELDOX*100 cps 20 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935419",
+      "name": "ZELDOX*100 cps 20 mg flacone",
+      "company": "PFIZER ESTABLISHED MED.IT Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935712",
+      "name": "ZELDOX*1 flaconcino IM polv 20 mg/ml",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935674",
+      "name": "ZELDOX*100 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935662",
+      "name": "ZELDOX*60 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935650",
+      "name": "ZELDOX*56 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935647",
+      "name": "ZELDOX*50 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935635",
+      "name": "ZELDOX*30 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935623",
+      "name": "ZELDOX*20 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935611",
+      "name": "ZELDOX*14 cps 80 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935585",
+      "name": "ZELDOX*100 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935573",
+      "name": "ZELDOX*60 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935561",
+      "name": "ZELDOX*56 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935559",
+      "name": "ZELDOX*50 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935546",
+      "name": "ZELDOX*30 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935534",
+      "name": "ZELDOX*20 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935522",
+      "name": "ZELDOX*14 cps 60 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935496",
+      "name": "ZELDOX*100 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935484",
+      "name": "ZELDOX*60 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935472",
+      "name": "ZELDOX*56 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935460",
+      "name": "ZELDOX*50 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935458",
+      "name": "ZELDOX*30 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935445",
+      "name": "ZELDOX*20 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935433",
+      "name": "ZELDOX*14 cps 40 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935407",
+      "name": "ZELDOX*100 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935395",
+      "name": "ZELDOX*60 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935383",
+      "name": "ZELDOX*56 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935371",
+      "name": "ZELDOX*50 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935369",
+      "name": "ZELDOX*30 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935357",
+      "name": "ZELDOX*20 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
+    },
+    {
+      "aic": "034935344",
+      "name": "ZELDOX*14 cps 20 mg",
+      "company": "VIATRIS PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-09",
+      "circular": "166/2026"
     }
   ],
   "revoked_prefixes6": [
