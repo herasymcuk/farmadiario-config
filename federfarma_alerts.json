@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09T11:22:30.906Z",
+  "last_updated": "2026-12-16T11:21:03.411Z",
   "revoked_aics": [
     {
       "aic": "041505013",
@@ -1576,6 +1576,114 @@
       "grace_days": 180,
       "date": "2026-12-09",
       "circular": "166/2026"
+    },
+    {
+      "aic": "049981018",
+      "name": "PLERIXAFOR EG*1 flaconcino SC 1,2 ml 20 mg/ml",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "050858012",
+      "name": "LEVOSIMENDAN EG*1 flaconcino EV 5 ml 2,5 mg/ml",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "050858024",
+      "name": "LEVOSIMENDAN EG*4 flaconcini EV 5 ml 2,5 mg/ml",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "050858036",
+      "name": "LEVOSIMENDAN EG*10 flaconcini EV 5 ml 2,5 mg/ml",
+      "company": "EG SpA",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "047888019",
+      "name": "FINGOLIMOD PHARMATEN*28 cps 0,5 mg",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "047888021",
+      "name": "FINGOLIMOD PHARMATEN*98 cps 0,5 mg",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "047888033",
+      "name": "FINGOLIMOD PHARMATEN*7 cps 0,5 mg",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "047995016",
+      "name": "CABAZITAXEL TILLOMED*1 flaconcino polv EV 60 mg 1,5 ml + 1 flaconcino 5,67 ml solvente",
+      "company": "TILLOMED ITALIA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "035027010",
+      "name": "METOCAL VITAMINA D3*20 cpr masticabili 600 mg/400 UI",
+      "company": "VIATRIS HEALTHCARE LIMITED",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "035027022",
+      "name": "METOCAL VITAMINA D3*30 cpr mast 600 mg/400 UI",
+      "company": "VIATRIS HEALTHCARE LIMITED",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "035027034",
+      "name": "METOCAL VITAMINA D3*60 cpr masticabili 600 mg + 400 UI",
+      "company": "VIATRIS HEALTHCARE LIMITED",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "aic": "049292016",
+      "name": "BENZAC*gel 40 g 5%",
+      "company": "FARMA 1000 Srl",
+      "type": "REVOCA_AIP",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
     }
   ],
   "revoked_prefixes6": [
@@ -1632,6 +1740,24 @@
       "grace_days": 180,
       "date": "2026-12-01",
       "circular": "165"
+    },
+    {
+      "prefix6": "048064",
+      "name": "NAEGOTI",
+      "company": "MEDAC PHARMA Srl",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
+    },
+    {
+      "prefix6": "051969",
+      "name": "LABIGAT",
+      "company": "PHARMATHEN S.A.",
+      "type": "REVOCA_AIC",
+      "grace_days": 180,
+      "date": "2026-12-16",
+      "circular": "175/2026"
     }
   ],
   "recalled_lots": [
