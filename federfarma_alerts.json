@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16T11:21:03.411Z",
+  "last_updated": "2026-12-22T23:21:20.979Z",
   "revoked_aics": [
     {
       "aic": "041505013",
@@ -1770,10 +1770,22 @@
       "reason": "Difetto nel confezionamento primario",
       "date": "2026-11-25",
       "circular": "985/2026"
+    },
+    {
+      "aic": "040643013",
+      "name": "BUPRENORFINA SUN 2 mg compresse sublinguali",
+      "company": "Sun Pharma Italia Srl",
+      "lot": "DNH0231A",
+      "expiry": "08/2028",
+      "reason": "Astucci privi di blister",
+      "date": "2026-12-22",
+      "circular": "1842026"
     }
   ],
   "new_aics": [],
   "notices": [
+    "[2026-12-22] Disposto il ritiro cautelativo del lotto DNH0231A del medicinale BUPRENORFINA SUN 2 mg per segnalazioni di astucci privi di blister.",
+    "[2026-12-22] POSTA CERTIFICATA: 1842026 - Ritiro lotto medicinale BUPRENORFINA SUN 2 mg",
     "[2026-11-25] Ritiro a scopo cautelativo del lotto n. 086215 scad. 08/2031 del medicinale PARACETAMOLO SELLA 500 mg 30 compresse (AIC 029811039) a seguito di comunicazione della ditta "
   ]
 }
